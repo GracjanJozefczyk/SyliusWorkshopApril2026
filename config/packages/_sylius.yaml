@@ -279,3 +279,7 @@ sylius_twig_hooks:
         'sylius_shop.base#javascripts':
             app_javascripts:
                 template: 'shop/javascripts.html.twig'
+        'sylius_shop.base.header.navbar.menu':
+            branded_products:
+                template: 'shop/brand/brandMenu.html.twig'
+                priority: 200
