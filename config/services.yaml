@@ -43,4 +43,10 @@ services:
 
     App\EventSubscriber\ProductSubscriber:
         arguments:
-            - '@sylius.context.customer'
+            - '@sylius.context.shopper'
+
+    App\Form\Type\BrandType:
+        arguments:
+            - '%sylius.model.brand.class%'
+            -
+                - 'sylius'

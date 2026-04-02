@@ -2,15 +2,15 @@ sylius_admin:
     resource: "@SyliusAdminBundle/Resources/config/routing.yml"
     prefix: '/%sylius_admin.path_name%'
     
-sylius_admin_brand_index:
-    path: /admin/brands
-    methods: [GET]
-    defaults:
-        _controller: sylius.controller.brand::indexAction
-        _sylius:
-            template: 'admin/brand/index.html.twig'
-            repository:
-                method: findEnabled
+#sylius_admin_brand_index:
+#    path: /admin/brands
+#    methods: [GET]
+#    defaults:
+#        _controller: sylius.controller.brand::indexAction
+#        _sylius:
+#            template: 'admin/brand/index.html.twig'
+#            repository:
+#                method: findEnabled
 
 sylius_admin_brand:
     resource: |
@@ -18,7 +18,6 @@ sylius_admin_brand:
         section: admin
         templates: "@SyliusAdmin\\shared\\crud"
         redirect: update
-        except: [index]
-#        grid: sylius_admin_brand
+        grid: sylius_admin_brand
     type: sylius.resource
     prefix: '/%sylius_admin.path_name%'
