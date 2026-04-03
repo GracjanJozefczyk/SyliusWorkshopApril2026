@@ -1,0 +1,4 @@
+sylius:
+    brand:
+        code:
+            not_blank: Brand code cannot be empty

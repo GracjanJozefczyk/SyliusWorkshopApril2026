@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<properties xmlns="https://api-platform.com/schema/metadata/properties-3.0"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:schemaLocation="https://api-platform.com/schema/metadata/properties-3.0 https://api-platform.com/schema/metadata/properties-3.0.xsd"
+>
+    <property resource="%sylius.model.brand.class%" name="id" identifier="false" writable="false" />
+    <property resource="%sylius.model.brand.class%" name="code" identifier="true" required="true" writable="true" />
+    <property resource="%sylius.model.brand.class%" name="name" writable="true" />
+    <property resource="%sylius.model.brand.class%" name="enabled" writable="true" />
+</properties>

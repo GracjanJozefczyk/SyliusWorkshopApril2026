@@ -1,0 +1,8 @@
+{
+    "name": "workshop/theme",
+    "extra": {
+        "sylius-theme": {
+            "title": "Workshop Theme"
+        }
+    }
+}

@@ -1,3 +1,6 @@
+sylius_api:
+    operations_to_remove:
+        - 'sylius_api_shop_product_get'
 when@dev:
     sylius_api:
         enabled: true

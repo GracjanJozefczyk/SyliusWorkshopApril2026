@@ -10,10 +10,11 @@ use Doctrine\Common\Collections\Collection;
 use Doctrine\ORM\Mapping as ORM;
 use Sylius\Resource\Model\CodeAwareInterface;
 use Sylius\Resource\Model\ResourceInterface;
+use Sylius\Resource\Model\ToggleableInterface;
 
 #[ORM\Entity]
 #[ORM\Table(name: 'sylius_brand')]
-class Brand implements ResourceInterface, CodeAwareInterface
+class Brand implements ResourceInterface, CodeAwareInterface, ToggleableInterface
 {
     #[ORM\Id]
     #[ORM\GeneratedValue]
@@ -52,7 +53,17 @@ class Brand implements ResourceInterface, CodeAwareInterface
         $this->name = $name;
     }
 
-    public function getEnabled(): ?bool
+    public function enable(): void
+    {
+        $this->enabled = true;
+    }
+
+    public function disable(): void
+    {
+        $this->enabled = false;
+    }
+
+    public function isEnabled(): ?bool
     {
         return $this->enabled;
     }
